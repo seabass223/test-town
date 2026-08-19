@@ -1,5 +1,6 @@
 node_modules/
 dist/
 .hermes/
+artifacts/
 *.log
 .DS_Store

@@ -1,7 +1,5 @@
 # Test Town
 
-![Ironwalker mech in an active route-locked walk state](public/ironwalker-showcase.png)
-
 An original, static isometric city-building sandbox inspired by mid-1990s simulation games.
 
 ## Run

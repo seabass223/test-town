@@ -1,5 +1,7 @@
 # Test Town
 
+![Test Town municipal works interface authorizing a bridge crossing](public/test-town-city-showcase.png)
+
 An original, static isometric city-building sandbox inspired by mid-1990s simulation games.
 
 ## Run

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.hermes/
+*.log
+.DS_Store

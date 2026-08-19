@@ -1,0 +1,5 @@
+# Architecture
+
+The app is divided into core contracts, deterministic world generation, isometric coordinates, simulation, canvas rendering, and DOM HUD/tool controls. Domain state is plain serializable data. Rendering reads state; tools mutate state through small command helpers. The world uses grid coordinates and the renderer projects them to screen coordinates using a camera value object. Entity definitions are data-driven so new building types can be added without changing the renderer. Save format is versioned JSON in localStorage.
+
+The production economy is simulation-owned: month boundaries produce raw materials from completed powered factories, then powered commercial buildings craft bounded finished-goods batches. Pollution is a derived metric rather than accumulated save data, while inventory and XP persist. `building-upgrades.ts` owns atomic upgrade validation and mutation, including costs, goods, XP, electricity, and component-local spare capacity. The DOM only displays those authoritative values and forwards Upgrade-tool clicks.

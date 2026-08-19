@@ -1,0 +1,153 @@
+{
+  "asset": "facade-emissive-atlas.png",
+  "qaComposite": "facade-emissive-atlas-qa.png",
+  "cellSize": 64,
+  "columns": 4,
+  "rows": 4,
+  "semantics": [
+    "window-warm-sparse",
+    "window-warm-bands",
+    "window-cool-sparse",
+    "window-cool-bands",
+    "sign-cyan-wide",
+    "sign-cyan-tall",
+    "sign-magenta-wide",
+    "sign-amber-wide",
+    "rooftop-hvac-cluster",
+    "rooftop-vent-bank",
+    "rooftop-service-box",
+    "rooftop-aerial-rail",
+    "rail-amber-dashes",
+    "rail-cyan-nodes",
+    "rail-mixed-platform",
+    "rail-safety-endcaps"
+  ],
+  "sha256": "7060d25e5d57930820cc4db3697a8fa4a0a9ab919a89445a157b23031ccb2db0",
+  "verification": {
+    "mode": "RGBA",
+    "size": [
+      256,
+      256
+    ],
+    "cellSize": 64,
+    "columns": 4,
+    "rows": 4,
+    "transparentRgbViolations": 0,
+    "isolatedStrongPixels": 0,
+    "partialAlphaPixels": 17548,
+    "cells": [
+      {
+        "index": 0,
+        "semantic": "window-warm-sparse",
+        "nonzeroAlpha": 1246,
+        "partialAlpha": 1134,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 1,
+        "semantic": "window-warm-bands",
+        "nonzeroAlpha": 1786,
+        "partialAlpha": 1639,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 2,
+        "semantic": "window-cool-sparse",
+        "nonzeroAlpha": 1218,
+        "partialAlpha": 1106,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 3,
+        "semantic": "window-cool-bands",
+        "nonzeroAlpha": 1744,
+        "partialAlpha": 1597,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 4,
+        "semantic": "sign-cyan-wide",
+        "nonzeroAlpha": 1484,
+        "partialAlpha": 978,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 5,
+        "semantic": "sign-cyan-tall",
+        "nonzeroAlpha": 1596,
+        "partialAlpha": 992,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 6,
+        "semantic": "sign-magenta-wide",
+        "nonzeroAlpha": 1322,
+        "partialAlpha": 978,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 7,
+        "semantic": "sign-amber-wide",
+        "nonzeroAlpha": 1364,
+        "partialAlpha": 1130,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 8,
+        "semantic": "rooftop-hvac-cluster",
+        "nonzeroAlpha": 1554,
+        "partialAlpha": 935,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 9,
+        "semantic": "rooftop-vent-bank",
+        "nonzeroAlpha": 1729,
+        "partialAlpha": 1354,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 10,
+        "semantic": "rooftop-service-box",
+        "nonzeroAlpha": 1939,
+        "partialAlpha": 964,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 11,
+        "semantic": "rooftop-aerial-rail",
+        "nonzeroAlpha": 1565,
+        "partialAlpha": 1369,
+        "edgeAlpha": 0
+      },
+      {
+        "index": 12,
+        "semantic": "rail-amber-dashes",
+        "nonzeroAlpha": 1024,
+        "partialAlpha": 876,
+        "edgeAlpha": 32
+      },
+      {
+        "index": 13,
+        "semantic": "rail-cyan-nodes",
+        "nonzeroAlpha": 1024,
+        "partialAlpha": 876,
+        "edgeAlpha": 32
+      },
+      {
+        "index": 14,
+        "semantic": "rail-mixed-platform",
+        "nonzeroAlpha": 1024,
+        "partialAlpha": 816,
+        "edgeAlpha": 32
+      },
+      {
+        "index": 15,
+        "semantic": "rail-safety-endcaps",
+        "nonzeroAlpha": 1024,
+        "partialAlpha": 804,
+        "edgeAlpha": 32
+      }
+    ]
+  }
+}
